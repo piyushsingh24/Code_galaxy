@@ -4,6 +4,14 @@
 # 🌌 CodeGalaxy - MERN Stack Project
 ### A Gamified & Visual Way to Learn Programming
 
+---
+
+### 📚 Project Documentation
+- [**Requirements**](file:///c:/Users/piyush/Desktop/Hackthon/coding%20visualization/Code-Galaxy/requirements.md)
+- [**System Design**](file:///c:/Users/piyush/Desktop/Hackthon/coding%20visualization/Code-Galaxy/design.md)
+
+---
+
 ## 🚀 About CodeGalaxy
 
 Programming is often hard for beginners because they cannot *see* what is happening behind the code.  
