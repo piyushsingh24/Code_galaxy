@@ -24,6 +24,7 @@ app.get('/', (req, res) => {
 app.use('/api/auth', authRoutes);
 app.use('/api/challenges', require('./routes/challengeRoutes'));
 app.use('/api/progress', require('./routes/progressRoutes'));
+app.use('/api/blogs', require('./routes/blogRoutes'));
 
 const PORT = process.env.PORT || 5000;
 

@@ -37,8 +37,8 @@ const AuthModal = ({ isOpen, onClose, initialMode = 'login', onLoginSuccess }: A
 
     try {
       const endpoint = mode === 'login'
-        ? 'http://localhost:5000/api/auth/login'
-        : 'http://localhost:5000/api/auth/signup';
+        ? `${import.meta.env.VITE_API_URL}/api/auth/login`
+        : `${import.meta.env.VITE_API_URL}/api/auth/signup`;
 
       const payload = {
         email: formData.email,

@@ -29,6 +29,7 @@ const Navbar = ({ onLoginClick, onSignupClick, onLogout, isLoggedIn = false }: N
     { name: 'Dashboard', path: '/dashboard' },
     { name: 'Challenges', path: '/challenges' },
     { name: 'Leaderboard', path: '/leaderboard' },
+    { name: 'Blogs', path: '/blogs' },
   ];
 
   return (

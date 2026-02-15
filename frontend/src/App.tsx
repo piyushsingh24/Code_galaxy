@@ -18,6 +18,9 @@ import Terms from "./pages/Terms";
 import Contact from "./pages/Contact";
 import Feedback from "./pages/Feedback";
 import ForgotPassword from "./pages/ForgotPassword";
+import Blogs from "./pages/Blogs";
+import BlogDetail from "./pages/BlogDetail";
+import CreateBlog from "./pages/CreateBlog";
 
 import { ThemeProvider } from "@/components/theme/ThemeProvider";
 import ProtectedRoute from "@/components/auth/ProtectedRoute";
@@ -70,6 +73,13 @@ const App = () => (
             <Route path="/feedback" element={<Feedback />} />
             <Route path="/forgot-password" element={<ForgotPassword />} />
             <Route path="/register" element={<Register />} />
+            <Route path="/blogs" element={<Blogs />} />
+            <Route path="/blogs/:id" element={<BlogDetail />} />
+            <Route path="/blogs/create" element={
+              <ProtectedRoute>
+                <CreateBlog />
+              </ProtectedRoute>
+            } />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </BrowserRouter>
